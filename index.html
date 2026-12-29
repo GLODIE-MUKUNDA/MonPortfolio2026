@@ -1,106 +1,71 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon Portfolio</title>
-    <link rel="stylesheet" href="CSS/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glodie Mukunda — Software Engineer & Database Administrator</title>
+  <meta name="description" content="Portfolio de Mukunda Wilondja Glodie, étudiant en L3 MSI à Lubumbashi. Développement logiciel, bases de données, SQL Server, PHP, C#, JavaScript, Excel et Power BI.">
+  <meta name="author" content="Mukunda Wilondja Glodie"><meta name="theme-color" content="#f7f7f4">
+  <meta property="og:type" content="website"><meta property="og:title" content="Glodie Mukunda — Portfolio"><meta property="og:description" content="Software Engineer · Database Administrator · Web Developer"><meta property="og:image" content="Images/Ma photo.jpg">
+  <link rel="canonical" href="https://mon-portfolio2026.vercel.app/">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css"><script src="JS/main.js" defer></script>
 </head>
 <body>
-  <header>
-    <div>
-        <a href="">Mon Portfolio</a>
-    </div>
-    <nav>
-        <ul>
-            <li><a href="index.html" class="active">Acceuil</a></li>
-            <li><a href="projets.html">Projets</a></li>
-            <li><a href="passions.html">Passion</a></li>
-            <li><a href="divertissement.html">Divertissement</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Retour en haut">GM<span>.</span></a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#about">À propos</a><a href="#projects">Projets</a><a href="#experience">Expérience</a><a href="#skills">Compétences</a><a class="nav-contact" href="#contact">Me contacter <span>↗</span></a>
     </nav>
-  </header>  
-  <main>
-    <section class="hero">
-        <div>
-            <h1>Bonjour, je suis Glodie</h1>
-            <p>Etudiant en L2  et Passionné par le Web</p>
-            <a href="projets.html">Voir mes projets</a>
-        </div>
-        <div>
-            <img src="Images/Ma photo.jpg" alt="Ma photo">
-        </div>
-    </section>
-    <section class="apropos">
-        <h2> À Propos de moi</h2> 
-        <p>
-            Bonjour!  Je m'appelle Glodie MUKUNDA et je suis étudiant dynamique et motivé en 
-            informatique à UDBL. pationné par le developpement web, l'intelligence artficielle, et
-            le design graphique, je suis constamment à la recherche de nouvelles oportunités 
-              d'apprentissage et de defis stimulants
-        </p>
-        <p>
-             Au cours de mes etudes, j'ai envoyer de solide compétences en programmation. je suis 
-            une personne rigoureuse, créative et j'aime travailler en equipe pour atteindre des objectifs
-            communs. Mon objectif est de contribuer a des projets innovants,
-             trouver un stage et maitriser le framework laravel
-        </p>
-    </section>
-    <section class="competences">
-        <h2> Mes competences </h2>
-        <table>
-            <thead>
-              <tr>
-                <th>CATEGORIE</th>
-                <th>COMPETENCE</th>
-                <th>NIVEAU</th>
-              </tr>
-            </thead>
-            <tbody>
-                
-                <tr>
-                    <td>Programmation</td>
-                    <td>HTML ,CSS,JAVAScript ,python</td>
-                    <td>avancé</td>
-                 </tr>  
-        
-            <tr>
-                <td> Design</td>
-                <td>Figma, Photoshop(bases)</td>
-                <td>intermediaire</td>
-            </tr>
-            <tr>
-                <td>langue</td>
-                <td>Français (natif), anglais (fluide)</td>
-                <td>avancé</td>
-            </tr>
-            <tr>
-                <td>Outils</td>
-                <td>Git, vs code, suite office</td>
-                <td>avancé</td>
-            </tr>
-            <tr>
-                <td>soft skills</td>
-                <td>communication, resolution de problèmes, autonomie</td>
-                <td>Expert</td>
-            </tr>
-            </tbody>
+  </header>
 
-        </table>
+  <main id="top" class="page-shell">
+    <section class="intro section-grid">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OUVERT AUX OPPORTUNITÉS PROFESSIONNELLES</p>
+        <h1>Mukunda<br>Wilondja <span>Glodie.</span></h1>
+        <p class="role-line">Software Engineer <i>·</i> Database Administrator <i>·</i> Web Developer</p>
+        <p class="intro-text">Je conçois des applications, structure des bases de données et développe des outils numériques qui simplifient les processus métier. J’aime partir d’un besoin réel pour construire une solution claire, fiable et utile.</p>
+        <div class="intro-actions"><a class="button button-dark" href="#projects">Découvrir mes projets <span>↘</span></a><a class="text-link" href="https://github.com/GLODIE-MUKUNDA" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div>
+        <div class="intro-meta"><span>Lubumbashi, RDC</span><span>·</span><span>L3 Management des Systèmes d’Information</span></div>
+        <div class="hero-contact"><span>UNE IDÉE OU UNE OPPORTUNITÉ ?</span><a href="mailto:glodiemukunda96@gmail.com">glodiemukunda96@gmail.com ↗</a><a href="tel:+243991901766">+243 991 901 766 ↗</a></div>
+      </div>
+      <div class="portrait-wrap"><div class="portrait-frame"><img src="Images/me.jpeg" alt="Portrait de Mukunda Wilondja Glodie"></div><span class="portrait-caption">INFORMATIQUE &amp; TECHNOLOGIE — RDC</span><span class="portrait-index">01 / 06</span><div class="portrait-stamp"><br>Glodie<br><span>✳</span></div></div>
     </section>
+
+    <div class="ticker" aria-label="Domaines de travail"><div class="ticker-track"><span>SOFTWARE DEVELOPMENT</span><b>✳</b><span>DATABASE MANAGEMENT</span><b>✳</b><span>BUSINESS INTELLIGENCE</span><b>✳</b><span>WEB DEVELOPMENT</span><b>✳</b><span>SOFTWARE DEVELOPMENT</span><b>✳</b><span>DATABASE MANAGEMENT</span><b>✳</b><span>BUSINESS INTELLIGENCE</span><b>✳</b><span>WEB DEVELOPMENT</span><b>✳</b></div></div>
+
+    <section id="about" class="about section-block reveal">
+      <div class="section-label"><span>01</span> À PROPOS</div>
+      <div class="about-content"><h2>Curieux de nature.<br><em>Orienté solutions.</em></h2><div class="about-copy"><p>Je suis Mukunda Wilondja Glodie, étudiant en troisième année de Licence en Management des Systèmes d’Information (L3 MSI) à l’UDBL. Je m’intéresse particulièrement au développement logiciel, aux bases de données et à la transformation des besoins métiers en solutions numériques.</p><p>J’apprécie autant la logique derrière une base de données que la conception d’une interface simple à utiliser. Rigoureux, persévérant et à l’aise dans le travail en équipe, je continue à renforcer mes compétences à travers des projets pratiques.</p><p>Mon objectif est de contribuer à des projets informatiques concrets au sein d’une organisation, tout en évoluant dans les domaines du logiciel, des données et des systèmes d’information.</p><a class="arrow-link" href="#contact">Parlons de votre projet <span>↗</span></a></div></div>
+      <div class="about-bottom"><div><span class="mini-label">FORMATION ACTUELLE</span><strong>Licence 3 — MSI</strong><small>UDBL · RDC</small></div><div><span class="mini-label">DOMAINES D’INTÉRÊT</span><strong>Logiciel · Données · Web</strong><small>Conception, développement et exploitation</small></div><div><span class="mini-label">LANGUES DE DÉVELOPPEMENT</span><strong>C# · Java · PHP · JavaScript</strong><small>HTML · CSS · SQL</small></div></div>
+    </section>
+
+    <section id="projects" class="projects section-block reveal">
+      <div class="section-heading"><div><div class="section-label"><span>02</span> PROJETS SÉLECTIONNÉS</div><h2>Des solutions pensées<br><em>pour le terrain.</em></h2></div><p>Des projets pratiques autour de la gestion, des données et du développement d’applications.</p></div>
+      <div class="project-list">
+        <article class="project-item featured-project"><a class="project-image" href="https://github.com/GLODIE-MUKUNDA" target="_blank" rel="noreferrer"><img src="Images/gecamine.png" alt="Illustration d'un tableau de bord de données" loading="lazy"><span class="image-arrow">↗</span><span class="featured-badge">PROJET MIS EN AVANT</span></a><div class="project-info"><div class="project-topline"><span>01 / SYSTÈME D’INFORMATION RH</span><span>PROJET FONCTIONNEL</span></div><h3>Plateforme de recensement du personnel — Gécamines</h3><p>Conception d’une plateforme de recensement et de gestion des informations du personnel. Elle comprend un formulaire d’enregistrement, une base SQL Server, un espace administrateur sécurisé, un tableau de bord statistique, la recherche des employés et des fiches individuelles consultables et imprimables.</p><div class="tags"><span>PHP</span><span>JavaScript</span><span>SQL Server</span><span>PDO</span><span>HTML / CSS</span></div><a class="project-link" href="https://github.com/GLODIE-MUKUNDA" target="_blank" rel="noreferrer">Voir mes projets sur GitHub <span>↗</span></a></div></article>
+        <article class="project-item reverse"><a class="project-image" href="https://github.com/GLODIE-MUKUNDA" target="_blank" rel="noreferrer"><img src="Images/maquette UI.jpeg" alt="Maquette d'interface utilisateur" loading="lazy"><span class="image-arrow">↗</span></a><div class="project-info"><div class="project-topline"><span>02 / APPLICATION MÉTIER</span><span>EN CONCEPTION</span></div><h3>Applications de gestion</h3><p>Étude et réalisation d’applications orientées métier : organisation des informations, gestion des opérations, conception des interfaces et structuration des bases de données.</p><div class="tags"><span>C#</span><span>.NET</span><span>SQL Server</span><span>Modélisation</span></div><a class="project-link" href="https://github.com/GLODIE-MUKUNDA" target="_blank" rel="noreferrer">Voir mes dépôts <span>↗</span></a></div></article>
+        <article class="project-item"><a class="project-image" href="https://github.com/GLODIE-MUKUNDA" target="_blank" rel="noreferrer"><img src="Images/imagedata.jpeg" alt="Analyse et visualisation de données" loading="lazy"><span class="image-arrow">↗</span></a><div class="project-info"><div class="project-topline"><span>03 / DATA &amp; ANALYSE</span><span>TRAVAUX PRATIQUES</span></div><h3>Analyse &amp; visualisation de données</h3><p>Travaux de préparation, d’organisation et d’analyse de données avec des tableaux de bord destinés à faciliter la lecture des informations et le suivi d’indicateurs.</p><div class="tags"><span>Excel avancé</span><span>Power BI</span><span>SQL</span></div><a class="project-link" href="https://github.com/GLODIE-MUKUNDA" target="_blank" rel="noreferrer">Voir mon GitHub <span>↗</span></a></div></article>
+      </div>
+      <p class="project-note">Les descriptions présentent le travail réalisé et les fonctionnalités développées. D’autres démonstrations et dépôts seront ajoutés progressivement.</p>
+    </section>
+
+    <section id="experience" class="experience section-block reveal">
+      <div class="section-label"><span>03</span> EXPÉRIENCE</div><div class="experience-row"><div><p class="date-label">EXPÉRIENCE EN ENTREPRISE</p><h2>Ruashi Mining</h2><p class="experience-role">Stagiaire — Service des Ressources Humaines</p><span class="experience-chip">TIME &amp; ATTENDANCE</span></div><div class="experience-description"><p>Participation aux opérations liées au suivi du temps de présence du personnel : vérification et correction du pointage, traitement des exceptions, suivi des heures supplémentaires et mise à jour des équipes, horaires et changements de planning.</p><p>Cette immersion m’a permis de comprendre comment un système d’information soutient les activités quotidiennes d’un service RH et l’importance de la qualité des données dans les opérations de l’entreprise.</p><div class="experience-skills"><span>Gestion des données</span><span>Suivi des présences</span><span>Excel</span><span>Outils RH</span></div></div></div>
+    </section>
+
+    <section id="skills" class="skills section-block reveal">
+      <div class="section-label"><span>04</span> COMPÉTENCES</div><div class="skills-layout"><div><h2>Une boîte à outils<br><em>en évolution.</em></h2><p class="skills-intro">Des compétences développées à travers les cours, les exercices pratiques et les projets personnels.</p></div><div class="skill-groups"><div class="skill-group"><h3>Langages &amp; développement web</h3><p>C# <span>·</span> Java <span>·</span> PHP <span>·</span> JavaScript <span>·</span> HTML5 <span>·</span> CSS3</p></div><div class="skill-group"><h3>Bases de données</h3><p>SQL <span>·</span> Microsoft SQL Server <span>·</span> Modélisation relationnelle <span>·</span> Requêtes</p></div><div class="skill-group"><h3>Analyse &amp; bureautique</h3><p>Excel avancé <span>·</span> RECHERCHEV <span>·</span> Tableaux croisés dynamiques <span>·</span> Power BI</p></div><div class="skill-group"><h3>Outils de travail</h3><p>Visual Studio <span>·</span> SSMS <span>·</span> Git <span>·</span> GitHub <span>·</span> Figma <span>·</span> XAMPP</p></div></div></div>
+      <div class="skill-cloud"><span>DATABASE DESIGN</span><span>APPLICATION DEVELOPMENT</span><span>DATA ANALYSIS</span><span>BUSINESS PROCESS</span><span>PROBLEM SOLVING</span><span>TEAMWORK</span></div>
+    </section>
+
+    <section class="approach section-block reveal"><div class="section-label"><span>05</span> MA FAÇON DE TRAVAILLER</div><div class="approach-grid"><h2>Comprendre.<br><em>Construire.</em><br>Améliorer.</h2><div class="approach-steps"><div><span>01</span><h3>Comprendre le besoin</h3><p>Identifier le problème, les utilisateurs et les objectifs avant de commencer à développer.</p></div><div><span>02</span><h3>Structurer la solution</h3><p>Organiser les données, définir les fonctionnalités et construire une base technique cohérente.</p></div><div><span>03</span><h3>Tester et améliorer</h3><p>Vérifier le fonctionnement, corriger les problèmes et rendre l’outil plus simple à utiliser.</p></div></div></div></section>
+
+    <section id="contact" class="contact section-block reveal"><div class="section-label"><span>06</span> CONTACT</div><div class="contact-content"><h2>Un besoin.<br>Une idée.<br><em>Une collaboration ?</em></h2><p>Je suis ouvert aux opportunités professionnelles rémunérées, aux collaborations et aux échanges autour du développement logiciel, des bases de données et de la data.</p><div class="contact-links"><a class="email-link" href="mailto:glodiemukunda96@gmail.com">glodiemukunda96@gmail.com <span>↗</span></a><a href="tel:+243991901766">+243 991 901 766 <span>↗</span></a><a href="https://wa.me/243991901766?text=Bonjour%20Glodie%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." class="whatsapp-contact" target="_blank" rel="noopener noreferrer" aria-label="Contacter Glodie sur WhatsApp">WhatsApp <span>↗</span></a><a href="https://github.com/GLODIE-MUKUNDA" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><button class="copy-email" type="button" data-email="glodiemukunda96@gmail.com">Copier l’adresse e-mail <span>＋</span></button></div><p class="copy-feedback" aria-live="polite"></p></div></section>
   </main>
-  <footer>
-    <p>&copy; 2026 Glodie . tous droits reservés</p>
-    <div>
-        <img src="Images/IMG_0745link.PNG" alt="logo lindink" width="30">
-        <img src="Images/IMG_0742_GitHub.JPG" alt="logo github" width="30">
-        <img src="Images/IMG_0740_X.JPG" alt="logo x" width="30">
-    </div>
-
-  </footer>
-</body>
-</html>
+  <footer class="site-footer"><a class="brand" href="#top">GM<span>.</span></a><p>Conçu et développé par Glodie Mukunda · <span id="year">2026</span></p><a href="#top">Retour en haut ↑</a></footer>
+  <a class="back-to-top" href="#top" aria-label="Retour en haut">↑</a>
+</body></html>
